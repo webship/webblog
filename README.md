@@ -10,3 +10,7 @@ Enhances your Drupal site by introducing a versatile Blog content type along
  dedicated blog pages, streamlining the presentation of blog content.
 * **User-Friendly**: Easy-to-use interface for both content creators
  and site visitors, promoting a seamless blogging experience.
+
+## Sponsor
+
+This project is free and open source. If it helps your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps the Webship projects working with every new Drupal release.

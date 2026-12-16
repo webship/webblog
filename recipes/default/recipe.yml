@@ -4,6 +4,7 @@ type: install
 install:
   - path
   - text
+  - text_with_summary
   - node
   - user
   - menu_ui

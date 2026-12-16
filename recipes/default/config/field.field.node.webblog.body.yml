@@ -6,6 +6,7 @@ dependencies:
     - node.type.webblog
   module:
     - text
+    - text_with_summary
 id: node.webblog.body
 field_name: body
 entity_type: node
